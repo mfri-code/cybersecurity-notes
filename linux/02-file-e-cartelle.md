@@ -5,7 +5,7 @@
 | `touch` | modifica timestamp dei file | `touch myfile` |
 | `mkdir` | crea nuova cartella | `mkdir newcartella` |
 | `cp` | copia file/dir in un'altro file/dir | `cp newfile /home/mario/newcartella` |
-| `mv` | rinomina file/dir o li sposta | `mv oldfile newfile` |
+| `mv` | sposta o rinomina file/dir | `mv oldfile newfile` |
 | `rm` | rimuove file/dir | `rm myfile` |
 | `file` | restituisce il tipo del file | `file banana.jpg` |
 
