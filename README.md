@@ -1,7 +1,7 @@
 # cybersecurity-notes
 My study notes on Linux, networking and Python, on my way into cybersecurity.
 
-# Descrizione
+## Descrizione
 Sono una studentessa di ingegneria informatica e sto studiando cybersecurity.
 Qui raccolgo i miei appunti e, più avanti, i miei progetti.
 
