@@ -10,6 +10,7 @@
 | `file` | restituisce il tipo del file | `file banana.jpg` |
 
 # touch 
+**Cosa fa:** modifica il timestamp del file se il file esiste, altrimenti crea un nuovo file vuoto 
 
 
 
