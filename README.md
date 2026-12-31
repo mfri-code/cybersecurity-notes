@@ -10,8 +10,12 @@ Qui raccolgo i miei appunti e, più avanti, i miei progetti.
 ### Linux 
 - [Navigazione](linux/01-navigazione.md): pwd, ls, cd
 - [File e cartelle](linux/02-file-e-cartelle.md): touch, mkdir, cp, mv, rm, file
-- [Leggere file](linux/03-leggere-file.md): cat, less
-- [Ricerca-e-testo](linux/04-ricerca-e-testo.md): find, grep, sort, uniq
+- [Leggere file](linux/03-leggere-file.md): cat, less, head, tail
+- [Ricerca e testo](linux/04-ricerca-e-testo.md): find, grep, sort, uniq
+- [Utenti e permessi](linux/05-utenti-e-permessi.md): su, sudo, chmod, chown
+- [Aiuto e shell](linux/06-aiuto-e-shell.md): whatis, alias, history
+- [Codifica](linux/07-codifica.md): base64, tr, xxd
+- [Compressione](linux/08-compressione.md): tar, gzip, bzip2
 
 ### Networking
 - Networking (in arrivo) 
