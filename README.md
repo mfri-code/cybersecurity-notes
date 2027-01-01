@@ -18,8 +18,8 @@ Qui raccolgo i miei appunti e, più avanti, i miei progetti.
 - [Compressione](linux/08-compressione.md): tar, gzip, bzip2
 
 ### Networking
-- [Comandi IP](networking/01-comandi-ip.md): ip addr, ip link, ip route, ping, ss (in arrivo)
-- [Modelli OSI e TCP/IP](networking/02-modelli-osi-tcpip.md): i livelli e cosa succede in ognuno (in arrivo)
+- [Comandi IP](networking/01-comandi-ip.md): ip addr, ip link, ip route, ping, ss 
+- [Modelli OSI e TCP/IP](networking/02-modelli-osi-tcpip.md): i livelli e cosa succede in ognuno
 - [Indirizzi e subnet](networking/03-indirizzi-e-subnet.md): IP, MAC, subnet mask, gateway, NAT (in arrivo)
 - [Porte TCP e UDP](networking/04-porte-tcp-udp.md): differenze, handshake, porte principali (in arrivo)
 - [Protocolli](networking/05-protocolli.md): DNS, DHCP, ARP, HTTP/HTTPS, SSH (in arrivo)
