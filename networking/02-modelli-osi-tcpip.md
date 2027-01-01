@@ -1,4 +1,4 @@
-### Modelli OSI e TCP/IP
+# Modelli OSI e TCP/IP
 
 ## Modello OSI 
 Il modello OSI è un modello concettuale a 7 livelli che descrive la comunicazione tra i sistemi 
@@ -12,7 +12,7 @@ Punto di contatto tra i software e la rete: fornisce i servizi di rete di cui le
 - DNS: tradurre i nomi dei siti in IP numerici
 - SMTP: posta elettronica 
 - FTP/SFTP: trasferimento file 
-- DHCP: assegnazione automatica degli IP ai dispostivi 
+- DHCP: assegnazione automatica degli IP ai dispositivi 
 
 ### Livello 6: Presentazione 
 Fa da "traduttore": converte i dati in un formato comprensibile a entrambe le parti e si occupa di codifica, compressione e cifratura.
@@ -32,7 +32,7 @@ Unità dati: segmento TCP e datagramma UDP
 ### Livello 3: Rete 
 Gestisce l'indirizzamento logico (IP) e l'instradamento dei pacchetti tra reti diverse. Riceve i segmenti dal liv 4, li incapsula in pacchetti e decide quale strada far percorrere a ogni pacchetto.
 
->*Se il pacchetto è troppo grande, viene frammentato. In IPv4 possono farla anche i router, in IPv6 solo il mittente*
+>*Se il pacchetto è troppo grande, viene frammentato: in IPv4 anche dai router, in IPv6 solo dal mittente*
 
 ### Livello 2: Collegamenti dati 
 Organizza i bit in frame e rileva errori e perdite di segnale sul collegamento **locale**.
@@ -64,7 +64,7 @@ Si occupa dell'instradamento dei pacchetti tramite IP e gestisce diagnostica bas
 >*Corrisponde al livello 3 OSI*
 
 ### Livello 1: Accesso alla rete
-Gestisce il trasferimento fisico dei dati su un mezzo trasmissivo e uso MAC 
+Gestisce il trasferimento fisico dei dati su un mezzo trasmissivo e usa i MAC 
 
 >*Unisce livello 1,2 OSI: Collegamento dati e Fisico (driver, MAC, ARP, interfacce)*
 
