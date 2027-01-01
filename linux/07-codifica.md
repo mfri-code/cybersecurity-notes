@@ -29,9 +29,20 @@ base64 -w 0 certificato.pem > cert.b64
 ## tr
 **Cosa fa:** legge dallo standard input (`stdin`) e sostituisce, comprime o rimuove singoli caratteri. Non accetta nomi di file come argomenti posizionali (usa `<` o `|`).
 
+`tr` non apre i file da solo: il testo deve arrivare dallo standard input. Questo comando quindi **dà errore**:
+
 ```bash
-tr 'a-z' 'A-Z' < note.txt      #Converte il testo in maiuscolo
+tr note.txt 'a-z' 'A-Z'              # errore
 ```
+
+Le forme corrette sono:
+
+```bash
+tr 'a-z' 'A-Z' < note.txt            # legge il file con <
+cat note.txt | tr 'a-z' 'A-Z'        # riceve il testo con la pipe
+```
+
+Entrambe mostrano il testo in maiuscolo, senza modificare `note.txt`.
 
 **Opzioni più utili:**
 * `-d`: elimina i caratteri specificati;
@@ -39,8 +50,8 @@ tr 'a-z' 'A-Z' < note.txt      #Converte il testo in maiuscolo
 * `-c`: inverte l'insieme di caratteri (complemento).
 
 ```bash
-echo "ciao   mondo" | tr -s ' '
-cat testo.txt | tr -d '\r'      #Rimuove i ritorni a capo CRLF di Windows
+echo "ciao   mondo" | tr -s ' '   #Rimuove gli spazi presenti nell'input
+cat testo.txt | tr -d '\r'        #Rimuove i ritorni a capo CRLF di Windows
 ```
 
 ## xxd
